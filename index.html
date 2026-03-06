@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Black Box Smart Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-layer"></div>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header glass">
+    <div class="logo">Black Box <span>Smart Home</span></div>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#ecosystem">Ecosystem</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero parallax" id="home">
+      <div class="hero-content reveal">
+        <p class="eyebrow">Future-Ready Automation</p>
+        <h1>Control Your Home With Smart Technology</h1>
+        <p class="subtext">Upgrade your home with intelligent automation, security, and energy-saving solutions.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">View Products</a>
+          <a class="btn btn-secondary" href="#contact">Contact Us</a>
+        </div>
+      </div>
+      <div class="hero-network glass reveal">
+        <h3>Connected Home Mesh</h3>
+        <div class="network-flow">
+          <span>Phone</span>
+          <span>Hub</span>
+          <span>Devices</span>
+          <span>Cloud</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats reveal">
+      <div class="stat-card glass">
+        <h3 class="counter" data-target="12000">0</h3>
+        <p>Homes Automated</p>
+      </div>
+      <div class="stat-card glass">
+        <h3 class="counter" data-target="95">0</h3>
+        <p>Energy Efficiency Gain (%)</p>
+      </div>
+      <div class="stat-card glass">
+        <h3 class="counter" data-target="24">0</h3>
+        <p>24/7 Security Monitoring</p>
+      </div>
+      <div class="stat-card glass">
+        <h3 class="counter" data-target="150">0</h3>
+        <p>Compatible Devices</p>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Why Black Box</p>
+        <h2>Smart Home Benefits</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card glass reveal float">
+          <div class="icon">⌂</div>
+          <h3>Remote Control</h3>
+          <p>Manage every connected device from your phone wherever you are.</p>
+        </article>
+        <article class="feature-card glass reveal float">
+          <div class="icon">🎙</div>
+          <h3>Voice Assistant Support</h3>
+          <p>Works seamlessly with Alexa, Google Assistant, and Siri automations.</p>
+        </article>
+        <article class="feature-card glass reveal float">
+          <div class="icon">⚡</div>
+          <h3>Energy Saving</h3>
+          <p>Intelligent routines reduce waste and optimize power consumption.</p>
+        </article>
+        <article class="feature-card glass reveal float">
+          <div class="icon">🛡</div>
+          <h3>Security Monitoring</h3>
+          <p>Real-time notifications and secure camera feeds for complete peace of mind.</p>
+        </article>
+        <article class="feature-card glass reveal float">
+          <div class="icon">🔁</div>
+          <h3>Smart Automation</h3>
+          <p>Create scenes and schedules to automate your mornings, nights, and travel.</p>
+        </article>
+        <article class="feature-card glass reveal float">
+          <div class="icon">🧩</div>
+          <h3>Easy Installation</h3>
+          <p>Modular components are designed for quick setup and effortless scaling.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="products" id="products">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Product Showcase</p>
+        <h2>Smart Devices Built For Every Room</h2>
+      </div>
+      <div class="product-grid">
+        <article class="product-card glass reveal"><h3>Smart Switch</h3><p>Touch + app control for lights and appliances.</p></article>
+        <article class="product-card glass reveal"><h3>Zigbee Hub</h3><p>Centralized, low-latency communication for your ecosystem.</p></article>
+        <article class="product-card glass reveal"><h3>Smart Camera</h3><p>Crystal-clear surveillance with AI motion detection.</p></article>
+        <article class="product-card glass reveal"><h3>Motion Sensor</h3><p>Instant triggers for security and automation routines.</p></article>
+        <article class="product-card glass reveal"><h3>Smart Door Lock</h3><p>Keyless access, temporary passcodes, and remote unlock.</p></article>
+        <article class="product-card glass reveal"><h3>Smart LED Controller</h3><p>Scene-based lighting with dynamic colors and scheduling.</p></article>
+      </div>
+    </section>
+
+    <section class="ecosystem parallax" id="ecosystem">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Smart Home Ecosystem</p>
+        <h2>Phone → Hub → Devices → Cloud</h2>
+      </div>
+      <div class="ecosystem-flow glass reveal">
+        <div class="node">Phone App</div>
+        <div class="arrow">→</div>
+        <div class="node">Black Box Hub</div>
+        <div class="arrow">→</div>
+        <div class="node">Switches, Cameras, Sensors</div>
+        <div class="arrow">→</div>
+        <div class="node">Secure Cloud AI</div>
+      </div>
+      <p class="automation-copy reveal">Automate real-life scenarios: turn lights on at sunset, lock doors at bedtime, and trigger security mode when everyone leaves home.</p>
+    </section>
+
+    <section class="demo" id="demo">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Product Demo</p>
+        <h2>See Automation In Action</h2>
+      </div>
+      <div class="video-placeholder glass reveal">
+        <div class="play-button">▶</div>
+        <p>Embed your product demo video here.</p>
+      </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Trusted By Homeowners</p>
+        <h2>What Customers Say</h2>
+      </div>
+      <div class="testimonial-grid">
+        <article class="testimonial-card glass reveal"><p>“My electricity bill dropped significantly after automating schedules with Black Box.”</p><h4>— Sarah M.</h4></article>
+        <article class="testimonial-card glass reveal"><p>“The camera alerts are instant and the app is incredibly easy to use.”</p><h4>— Daniel T.</h4></article>
+        <article class="testimonial-card glass reveal"><p>“From lighting to locks, everything works together perfectly through one hub.”</p><h4>— Priya K.</h4></article>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="cta-card glass reveal">
+        <h2>Make Your Home Smarter Today</h2>
+        <p>Upgrade to a safer, more efficient, and fully connected lifestyle.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">Shop Now</a>
+          <a class="btn btn-secondary" href="#contact">Contact Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer glass">
+    <div class="footer-brand">Black Box Smart Home</div>
+    <div class="footer-links">
+      <a href="#products">Products</a>
+      <a href="#support">Support</a>
+      <a href="#contact">Contact</a>
+      <a href="#social">Social Media</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
